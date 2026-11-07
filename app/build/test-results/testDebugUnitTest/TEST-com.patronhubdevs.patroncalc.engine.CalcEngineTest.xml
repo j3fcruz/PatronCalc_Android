@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.patronhubdevs.patroncalc.engine.CalcEngineTest" tests="41" skipped="0" failures="0" errors="0" timestamp="2026-11-02T05:44:31" hostname="LAPTOP-U0MNA96I" time="0.087">
+  <properties/>
+  <testcase name="sqrtTwo" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.028"/>
+  <testcase name="blockAttribute" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.0"/>
+  <testcase name="zeroDivision" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.0"/>
+  <testcase name="rejectBig" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.009"/>
+  <testcase name="rejectBadFactorial" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.001"/>
+  <testcase name="rejectDeepNesting" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.008"/>
+  <testcase name="precision" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.001"/>
+  <testcase name="factorial" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.0"/>
+  <testcase name="rejectUnknownConstant" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.001"/>
+  <testcase name="format" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.0"/>
+  <testcase name="logNonPower" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.005"/>
+  <testcase name="lnHuge" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.004"/>
+  <testcase name="rightAssociativePower" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.001"/>
+  <testcase name="rejectTrailingOperator" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.0"/>
+  <testcase name="square" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.0"/>
+  <testcase name="negativePower" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.001"/>
+  <testcase name="sinDegrees" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.001"/>
+  <testcase name="scientificLiteralFromResult" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.0"/>
+  <testcase name="rejectFractionalPower" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.0"/>
+  <testcase name="ln" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.003"/>
+  <testcase name="log" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.0"/>
+  <testcase name="sqrt" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.001"/>
+  <testcase name="order" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.001"/>
+  <testcase name="precedence" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.0"/>
+  <testcase name="rejectOtherMethods" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.0"/>
+  <testcase name="division" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.001"/>
+  <testcase name="rejectZeroToZero" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.0"/>
+  <testcase name="formatScientific" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.008"/>
+  <testcase name="blockImport" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.0"/>
+  <testcase name="cosDegrees" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.0"/>
+  <testcase name="negative" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.0"/>
+  <testcase name="radians" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.0"/>
+  <testcase name="parentheses" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.001"/>
+  <testcase name="blockHugePower" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.0"/>
+  <testcase name="blockCalls" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.0"/>
+  <testcase name="rejectTan90" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.0"/>
+  <testcase name="rejectUnbalanced" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.0"/>
+  <testcase name="unaryBelowPower" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.0"/>
+  <testcase name="rejectHugePower" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.0"/>
+  <testcase name="inverse" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.001"/>
+  <testcase name="rejectExtraArguments" classname="com.patronhubdevs.patroncalc.engine.CalcEngineTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

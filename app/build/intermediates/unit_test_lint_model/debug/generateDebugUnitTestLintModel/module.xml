@@ -1,0 +1,25 @@
+<lint-module
+    format="1"
+    dir="G:\My-Workspace\Android\PatronCalcAndroid\app"
+    name=":app"
+    type="APP"
+    maven="PatronCalc:app:unspecified"
+    agpVersion="8.10.1"
+    buildFolder="build"
+    bootClassPath="C:\Users\R5 ai\AppData\Local\Android\Sdk\platforms\android-36\android.jar;C:\Users\R5 ai\AppData\Local\Android\Sdk\build-tools\35.0.0\core-lambda-stubs.jar"
+    javaSourceLevel="17"
+    compileTarget="android-36">
+  <lintOptions
+      disable="PropertyEscape"
+      abortOnError="true"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true">
+    <severities>
+      <severity
+        id="PropertyEscape"
+        severity="IGNORE" />
+    </severities>
+  </lintOptions>
+  <variant name="debug"/>
+</lint-module>

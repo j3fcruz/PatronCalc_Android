@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">PatronCalc</string>
+    <string name="widget_name">PatronCalc</string>
+    <string name="widget_description">Full calculator on your home screen. Resize it to fill the space. Tap SCI for scientific keys.</string>
+</resources>
